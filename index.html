@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>number</title>
+</head>
+<body>
+    <h1 id="number"></h1>
+    <button onclick="starting()">click me</button>
+    <script>
+        starting =()=>{
+
+            let number = document.getElementById("number")
+            i=0;
+            setInterval(() => {
+                
+                number.innerHTML=i;
+                i++;
+                if (i<=100) {
+                    
+                }
+            }, 100);
+        }
+        starting();
+        
+    </script>
+</body>
+</html>
